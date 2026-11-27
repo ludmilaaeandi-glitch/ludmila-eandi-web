@@ -1,0 +1,25 @@
+# Sitio web personal — Ludmila Ayelen Eandi
+
+Esta es una primera versión funcional y adaptable a celulares de tu sitio personal.
+
+## Archivos
+- `index.html`: contenido y estructura de la web.
+- `styles.css`: diseño, colores y adaptación a móviles.
+- `script.js`: menú móvil, buscador y filtros de publicaciones.
+
+## Cómo verla en tu computadora
+1. Descomprimí la carpeta.
+2. Abrí `index.html` con Chrome, Safari, Edge o Firefox.
+3. Para modificar textos, abrí `index.html` con un editor de texto.
+
+## Antes de publicarla
+1. Reemplazá `TU-CORREO@EJEMPLO.COM` en `index.html` por tu correo real.
+2. En la sección “Sobre mí”, reemplazá el recuadro con iniciales por una fotografía tuya. Podés hacerlo cuando elijas la foto.
+3. Revisá y personalizá la biografía y los textos.
+4. Agregá tus enlaces reales de redes sociales si querés incorporarlos.
+
+## Publicación
+Podés publicar esta web gratis inicialmente con GitHub Pages o Netlify. Para un dominio personalizado (por ejemplo, ludmilaeandi.com) hay que comprobar disponibilidad y comprarlo por separado.
+
+## Importante
+Las publicaciones que aparecen son ejemplos editoriales iniciales, no artículos jurídicos publicados ni análisis de casos reales. El sitio no incluye todavía un panel privado para editar contenido: para agregar artículos hay que modificar el HTML, o podemos preparar una segunda versión con un gestor de contenidos.
